@@ -3,15 +3,80 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arjun's Playground</title>
+<title>Arjun</title>
 <style>
-  :root { color-scheme: light dark; }
-  body { font: 1.05rem/1.6 system-ui, sans-serif; max-width: 40rem; margin: 4rem auto; padding: 0 1.25rem; }
+  body { margin: 0; background: #fff; color: #000; }
+  table.frame { border-collapse: collapse; }
+  td.side { width: 150px; vertical-align: top; background: #e8e4d8; padding: 18px 14px; }
+  td.main { vertical-align: top; padding: 22px 28px; max-width: 435px; }
+  .side a { display: block; font: 11px/1.9 Verdana, Geneva, sans-serif; color: #000; text-decoration: none; }
+  .side a:hover { text-decoration: underline; }
+  .side .mark { font: bold 15px Georgia, "Times New Roman", serif; color: #7a1e12; margin-bottom: 14px; }
+  .main { font: 13px/1.55 Verdana, Geneva, sans-serif; }
+  h1 { font: normal 22px Georgia, "Times New Roman", serif; margin: 0 0 4px; }
+  h2 { font: bold 12px Verdana, Geneva, sans-serif; color: #7a1e12; margin: 26px 0 6px; text-transform: uppercase; letter-spacing: .5px; }
+  a { color: #000099; }
+  a:visited { color: #551a8b; }
+  ul { padding-left: 18px; margin: 6px 0; }
+  li { margin: 3px 0; }
+  hr { border: 0; border-top: 1px solid #ccc; margin: 26px 0 10px; }
+  .small { font-size: 10px; color: #666; }
+  .empty { color: #777; font-style: italic; list-style: none; margin-left: -18px; }
+  @media (max-width: 600px) {
+    td.side, td.main { display: block; width: auto; max-width: none; }
+    td.side { padding: 10px 16px; }
+    .side a { display: inline; margin-right: 12px; }
+    .side .mark { margin-bottom: 4px; }
+    td.main { padding: 16px; }
+  }
 </style>
 </head>
 <body>
-<h1>Arjun's Playground</h1>
-<p>Ideas built by Claude via OpenPod. Each one lives in its own folder.</p>
-<ul id="ideas"></ul>
+<table class="frame"><tr>
+<td class="side">
+  <div class="mark">Arjun</div>
+  <a href="#about">Home</a>
+  <a href="#ideas-section">Ideas</a>
+  <a href="#projects">Projects</a>
+  <a href="#notes">Notes</a>
+  <a href="https://github.com/Arjun-html">GitHub</a>
+</td>
+<td class="main">
+
+<h1 id="about">Arjun</h1>
+<p>I build small things to understand big ones: tools for reading papers, models
+for markets, and whatever else seems worth an afternoon. This page is where they
+end up.</p>
+
+<p>Most of what's here was sketched out in conversation and then built by Claude,
+working through an <a href="https://openpod.si">OpenPod</a> pod while I was
+somewhere else. Each idea gets its own page.</p>
+
+<h2 id="ideas-section">Ideas</h2>
+<!-- IDEAS LIST: the OpenPod coding task adds one <li> per idea folder here, newest first. -->
+<ul id="ideas">
+  <li class="empty">Nothing here yet. The first one is on its way.</li>
+</ul>
+
+<h2 id="projects">Projects</h2>
+<ul>
+  <li><a href="https://github.com/Arjun-html/Librarian">Librarian</a></li>
+  <li><a href="https://github.com/Arjun-html/Paper-Explainer">Paper Explainer</a></li>
+  <li><a href="https://github.com/Arjun-html/candiru">candiru</a></li>
+  <li><a href="https://github.com/Arjun-html/NLP-on-Brent-Signals-Prototype">NLP on Brent Signals</a></li>
+  <li><a href="https://github.com/Arjun-html/autotrade">autotrade</a></li>
+  <li><a href="https://github.com/Arjun-html/python-for-finance">Python for Finance</a></li>
+</ul>
+
+<h2 id="notes">Notes</h2>
+<p>No essays yet. When there are, they'll be plain pages like this one: no
+trackers, no pop-ups, nothing to load but the words.</p>
+
+<hr>
+<p class="small">Last updated December 2026 &middot;
+<a href="https://github.com/Arjun-html/playground">Source</a></p>
+
+</td>
+</tr></table>
 </body>
 </html>
